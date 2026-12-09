@@ -1,0 +1,72 @@
+classes:
+  - battery
+  - biological
+  - cardboard
+  - clothes
+  - electronic_waste
+  - glass
+  - metal
+  - paper
+  - plastic
+  - shoes
+  - trash
+
+stream_mapping:
+  battery: Hazardous
+  biological: Organic
+  cardboard: Recyclable
+  clothes: Recyclable
+  electronic_waste: Hazardous
+  glass: Recyclable
+  metal: Recyclable
+  paper: Recyclable
+  plastic: Recyclable
+  shoes: Recyclable
+  trash: Hazardous
+
+thresholds:
+  hazardous: 0.40
+  general: 0.65
+
+colors:
+  Hazardous: [220, 38, 38]
+  Organic: [34, 197, 94]
+  Recyclable: [37, 99, 235]
+  Uncertain: [245, 158, 11]
+
+disposal_instructions:
+  battery:
+    - "Keep batteries dry and away from heat."
+    - "Tape exposed terminals and use a certified battery collection point."
+  biological:
+    - "Drain liquids and place suitable material in a compost or organic-waste bin."
+    - "Keep treated or contaminated medical material out of compost."
+  cardboard:
+    - "Empty and flatten the cardboard."
+    - "Remove plastic liners and place it in dry recycling."
+  clothes:
+    - "Reuse or donate clean, wearable clothes."
+    - "Send damaged textiles to a textile recycling program."
+  electronic_waste:
+    - "Do not place in household waste or crush the item."
+    - "Use an authorized electronics/e-waste collection facility."
+  glass:
+    - "Separate by local recycling rules and remove lids."
+    - "Do not add broken bulbs or ceramics to standard glass recycling."
+  metal:
+    - "Empty and rinse containers."
+    - "Keep loose sharp metal secured and follow local scrap-metal rules."
+  paper:
+    - "Keep paper dry and remove non-paper attachments."
+    - "Place clean paper in the paper recycling stream."
+  plastic:
+    - "Empty and rinse containers."
+    - "Follow local resin-code and film-plastic rules."
+  shoes:
+    - "Donate usable shoes."
+    - "Use a textile or shoe recycling program for damaged footwear."
+  trash:
+    - "Do not guess; inspect for hazardous or recyclable contents."
+    - "Use a licensed general-waste service and follow local rules."
+
+contamination_warning: "Soiled Recyclable – Dispose as Organic / General Waste"

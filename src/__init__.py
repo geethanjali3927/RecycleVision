@@ -1,0 +1,1 @@
+"""RecycleVision modular inference package."""

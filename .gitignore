@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pt
+*.onnx
+*.h5
+*.keras
+*.pth
+*.ckpt
+.DS_Store
+.env
